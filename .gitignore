@@ -1,0 +1,15 @@
+# Node
+node_modules/
+
+# Docker
+.docker/
+
+# Kubernetes
+.kube/
+
+# OS
+*.log
+.DS_Store
+
+# Jenkins
+.env

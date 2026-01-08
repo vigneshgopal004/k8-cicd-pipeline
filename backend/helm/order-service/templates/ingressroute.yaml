@@ -1,0 +1,13 @@
+apiVersion: traefik.io/v1alpha1
+kind: IngressRoute
+metadata:
+  name: order-service
+spec:
+  entryPoints:
+    - web
+  routes:
+    - match: Path(`/orders`)
+      kind: Rule
+      services:
+        - name: order-service
+          port: 80

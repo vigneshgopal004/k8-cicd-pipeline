@@ -1,0 +1,5 @@
+image:
+  repository: vignesh407/frontend-app
+  tag: latest
+
+replicaCount: 2
