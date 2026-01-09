@@ -12,6 +12,6 @@ app.get('/orders', (req, res) => {
   });
 });
 
-app.listen(8080, () => {
+app.listen(8080, '0.0.0.0', () => {
   console.log("Order service running on port 8080");
 });
