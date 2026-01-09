@@ -21,7 +21,7 @@ pipeline {
         script {
           if (params.SERVICE == 'frontend') {
             env.IMAGE_NAME = "${REGISTRY}/frontend-app"
-            env.DOCKER_CONTEXT = "frontend"
+            env.DOCKER_CONTEXT = "./frontend"
             env.HELM_CHART = "frontend/helm/frontend"
             env.NAMESPACE = "frontend-prod"
             env.RELEASE = "frontend-prod"
@@ -29,7 +29,7 @@ pipeline {
 
           if (params.SERVICE == 'backend') {
             env.IMAGE_NAME = "${REGISTRY}/order-service"
-            env.DOCKER_CONTEXT = "backend"
+            env.DOCKER_CONTEXT = "./backend"
             env.HELM_CHART = "backend/helm/order-service"
             env.NAMESPACE = "order-prod"
             env.RELEASE = "order-prod"
